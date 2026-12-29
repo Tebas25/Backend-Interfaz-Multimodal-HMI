@@ -13,7 +13,7 @@ ORDER, STATUS = 0, 1
 
 
 async def simulate() -> None:
-    await asyncio.sleep(1)  # espera a que el servidor esté arriba
+    await asyncio.sleep(1)
     client = AsyncModbusTcpClient(HOST, port=PORT)
     await client.connect()
 
