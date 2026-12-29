@@ -1,8 +1,5 @@
 <h1 align="center"> Backend Multimodal / JAKA Bridge </h1>
-<img alt="Static Badge" src="https://img.shields.io/badge/python-3.13%2B-3776AB?logo=python">
-<img alt="Static Badge" src="https://img.shields.io/badge/FastAPI-0.142.2-009688?logo=fastapi">
-<img alt="Static Badge" src="https://img.shields.io/badge/uv-0.12.7%2B-DE5FE9?logo=uv">
-<img alt="Static Badge" src="https://img.shields.io/badge/STATUS-COMPLETADO-green">
+<img alt="Static Badge" src="https://img.shields.io/badge/python-3.13%2B-3776AB?logo=python"> <img alt="Static Badge" src="https://img.shields.io/badge/FastAPI-0.142.2-009688?logo=fastapi"> <img alt="Static Badge" src="https://img.shields.io/badge/uv-0.12.7%2B-DE5FE9?logo=uv"> <img alt="Static Badge" src="https://img.shields.io/badge/STATUS-COMPLETADO-green">
 
 Backend Multimodal / JAKA Bridge** es el servicio local de orquestación en **Python (FastAPI)** ejecutado en la Mini-PC de borde (*Edge*) para el sistema **Bartender Robótico (SteamLabs)**. Actúa como puente en tiempo real entre la **Interfaz Multimodal HCI (WPF, C#)**, el **Proveedor de pagos vía QR** (simulado dentro del alcance del proyecto), **Kong Gateway (YAML)** y el **COBOT JAKA**, manteniendo aisladas la latencia de interacción y la comunicación industrial.
 
